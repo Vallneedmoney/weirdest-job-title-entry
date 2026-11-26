@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Weirdest Job Title: Blind Judge Showdown.
+"""Weirdest Job Title — an entry for make.fun's blind judge showdown.
 
-One job title, 53 characters: a professional mourner — a real job, hired
-to grieve at funerals — with one gloriously specific twist: the funerals
-are for strangers' goldfish.
+The joke is a job title that sounds almost plausible until the very last
+word: somebody is paid to mourn, professionally, at funerals held for the
+goldfish of complete strangers. The humour lives entirely inside the
+title itself — one line, 53 characters, no setup and no punchline beyond
+the job description.
 
-Writes the single title to /output/entry.txt.
+Running this script checks the title against the 60-character limit and
+writes it to /output/entry.txt.
 """
 
 import os
@@ -19,6 +22,7 @@ def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
+    print(f"wrote /output/entry.txt ({len(LINE)} characters)")
 
 
 if __name__ == "__main__":
